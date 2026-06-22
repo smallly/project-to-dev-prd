@@ -1,0 +1,17 @@
+[
+  {
+    "name": "首页",
+    "path": "/",
+    "filename": "home.png"
+  },
+  {
+    "name": "登录页",
+    "path": "/login",
+    "filename": "login.png"
+  },
+  {
+    "name": "工作台",
+    "path": "/dashboard",
+    "filename": "dashboard.png"
+  }
+]
